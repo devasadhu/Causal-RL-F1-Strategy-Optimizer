@@ -1,0 +1,21 @@
+# Virtual Environment
+venv_f1/
+.venv/
+.env
+
+# Dependencies and Logs
+__pycache__/
+*.pyc
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Large Model Files (Do NOT track these large, generated files)
+data/models/*.pkl
+data/models/*.h5
+data/models/*.zip
+
+# Data Files (Do NOT track large processed data)
+data/raw/
+data/processed/

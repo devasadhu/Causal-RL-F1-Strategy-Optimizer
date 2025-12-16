@@ -1,0 +1,38 @@
+# Core Dependencies
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# F1 Data Acquisition
+fastf1>=3.0.0
+
+# Machine Learning & Causal Inference
+scikit-learn>=1.3.0
+lightgbm>=4.0.0
+causal-learn>=0.1.3.6
+
+# Reinforcement Learning
+gymnasium>=0.29.0
+stable-baselines3>=2.1.0
+torch>=2.0.0  # PyTorch for DQN neural networks
+
+# Data Visualization (for causal graphs)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+pydot>=1.4.2  # Requires Graphviz system package
+
+# Utilities
+joblib>=1.3.0  # Model serialization
+tqdm>=4.65.0   # Progress bars
+
+# Optional: Development & Testing
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.0.0
+
+# Optional: Jupyter Notebooks
+# jupyter>=1.0.0
+# ipykernel>=6.25.0
+
+# Optional: Enhanced Logging
+# tensorboard>=2.14.0  # For DQN training visualization
